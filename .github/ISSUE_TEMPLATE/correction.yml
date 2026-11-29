@@ -1,0 +1,36 @@
+name: Correction request
+description: Report a suspected error in a BMAL record, statistic or brief
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: "Requests are public. Do not include personal or confidential information. Each request is checked against the primary source."
+  - type: input
+    id: release
+    attributes:
+      label: Release
+      description: Shown on the Methodology page and in every download (for example research_v1.4)
+    validations:
+      required: true
+  - type: input
+    id: identifier
+    attributes:
+      label: Transaction or statistic identifier
+      description: For example D00051, or a statistic id such as AVAIL_AQ_2023, or the brief title
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong
+      description: The field or statement, the value BMAL shows and the value you believe is correct
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Primary source
+      description: Link to the agency document or record (Federal Reserve, OCC, FDIC, FFIEC NIC, SEC) and the page or entry
+    validations:
+      required: true
